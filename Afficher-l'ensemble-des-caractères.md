@@ -1,0 +1,1 @@
+Pour afficher l'ensemble des caractères disponibles dans l'ordre, il faut éxécuter le fichier contenant les fonctions.
